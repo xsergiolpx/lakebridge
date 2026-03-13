@@ -136,7 +136,3 @@ schemas:
             type: INTEGER
           - name: total_run_time_secs
             type: DOUBLE
-      test_nulloutput:
-        columns:
-          - name: x
-            type: VARCHAR
